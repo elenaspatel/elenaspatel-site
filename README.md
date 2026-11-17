@@ -26,7 +26,7 @@ Dates are `YYYY-MM-DD`, `YYYY-MM`, or `YYYY`. Lists sort newest first automatica
 - Audience is mostly policymakers and Hill staff, but the site must read as academic. Polished, not gimmicky. No news feed.
 - Must work well on phones. Check any layout change at phone width (375 px), with no sideways scroll.
 - White background, serif headings (Source Serif 4), sans body (Source Sans 3), TPC navy #053769.
-- Research-area pages: policy research and academic research side by side, five items each by default (equal lengths), then a row with testimony, government work, and press. Pages stay short: intro, key findings, the few most recent items, then "All …" links into the filtered Publications/Media pages. Full lists live once, on those pages, with older years folded.
+- Research-area pages: policy research and academic research side by side, about five items each by default; the academic column lists published papers first, then every working paper for the area under its own 'Working papers' heading (academic convention), with published papers filling the column to about five, then a row with testimony, government work, and press. Pages stay short: intro, key findings, the few most recent items, then "All …" links into the filtered Publications/Media pages. Full lists live once, on those pages, with older years folded.
 - Research areas, in order: Tax policy; Social insurance, health, and work; Housing and infrastructure; Governance of firms and nonprofits; Postal policy.
 - Group roundups (Around the Halls, Please Discuss, expert panels) stay off the site, same as the CV.
 - Key findings must come from Elena's published work. No invented numbers.

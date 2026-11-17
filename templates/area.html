@@ -21,8 +21,15 @@
 {% macro academic_sec() %}{% if academic or working %}
     <section aria-labelledby="academic">
       <h2 id="academic">Academic research</h2>
-      <ol class="entries">{% for p in academic %}{{ paper(p) }}{% endfor %}{% for p in working %}{{ paper(p) }}{% endfor %}</ol>
-      {% if academic_total > academic|length %}<p><a class="more" href="{{ base }}publications.html?topic={{ area.key }}">All {{ academic_total }} papers →</a></p>{% endif %}
+      {% if academic %}
+      <h3 class="subhead">Published</h3>
+      <ol class="entries">{% for p in academic %}{{ paper(p) }}{% endfor %}</ol>
+      {% if academic_total > academic|length %}<p><a class="more" href="{{ base }}publications.html?topic={{ area.key }}&amp;type=article">All {{ academic_total }} published papers →</a></p>{% endif %}
+      {% endif %}
+      {% if working %}
+      <h3 class="subhead">Working papers</h3>
+      <ol class="entries">{% for p in working %}{{ paper(p) }}{% endfor %}</ol>
+      {% endif %}
     </section>{% endif %}{% endmacro %}
 {% macro policy_sec() %}{% if policy %}
     <section aria-labelledby="policy">

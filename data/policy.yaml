@@ -2,6 +2,7 @@
 # kind: research (Brookings "Research" label or substantial report) | commentary | op-ed (outside outlet)
 # date: YYYY-MM-DD where known, else YYYY. topics: keys from areas.yaml, primary first.
 # Group roundups (Around the Halls, Please Discuss, expert panels) are deliberately left out.
+- {title: "The tax code already has an AI policy: It pays companies to borrow", with: "Thomas Brosy", outlet: "Brookings", date: "2026-11-17", kind: commentary, topics: [tax], url: "https://www.brookings.edu/articles/the-tax-code-already-has-an-ai-policy-it-pays-companies-to-borrow/"}
 - {title: "Taxing artificial intelligence: What's on the table, and what's at stake", with: "Aparna Mathur", outlet: "Brookings", date: "2026-10-27", kind: commentary, topics: [tax], url: "https://www.brookings.edu/articles/taxing-artificial-intelligence-whats-on-the-table-and-whats-at-stake/"}
 - {title: "New post office policy could lead to the rejection of tens of thousands of mail-in ballots in November", outlet: "Brookings", date: "2026-09-23", kind: commentary, topics: [postal], url: "https://www.brookings.edu/articles/new-post-office-policy-could-lead-to-the-rejection-of-tens-of-thousands-of-mail-in-ballots-in-november/"}
 - {title: "Postal network redesign and mail ballot rejections in the 2026 primaries", outlet: "Brookings", date: "2026-09-23", kind: research, topics: [postal], url: "https://www.brookings.edu/articles/postal-network-redesign-and-mail-ballot-rejections-in-the-2026-primaries/"}
