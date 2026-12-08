@@ -161,9 +161,9 @@ working:
     topics: [social]
 
   - title: "The Elasticity of Corporate Taxable Income Across Countries"
-    with: "Claudio Agostini, Katarzyna Bilicka, and Nathan Seegert"
+    with: "Claudio Agostini et al. (26 authors, including Katarzyna Bilicka and Nathan Seegert)"
     status: "NBER Working Paper w34945"
-    date: "2025"
+    date: "2026-03"
     url: "https://www.nber.org/papers/w34945"
     also:
       - {label: "Brookings brief", title: "Corporate tax responsiveness varies across countries", url: "https://www.brookings.edu/articles/corporate-tax-responsiveness-varies-across-countries-and-that-heterogeneity-matters-for-global-coordination/"}
