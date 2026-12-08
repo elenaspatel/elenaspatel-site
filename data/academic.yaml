@@ -11,7 +11,7 @@ published:
     free: {label: "SSRN 4297537", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4297537"}
     also:
       - {label: "Brookings brief", title: "The governance costs of hospitals without owners", url: "https://www.brookings.edu/articles/nonprofit-hospital-tax-exemption-governance-oversight/"}
-    topics: [governance, tax]
+    topics: [tax, governance]
 
   - title: "One Big Beautiful Bill? A Preliminary Assessment"
     with: "William Gale, Benjamin Page, and Joseph Rosenberg"
