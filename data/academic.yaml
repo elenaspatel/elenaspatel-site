@@ -169,6 +169,15 @@ working:
       - {label: "Brookings brief", title: "Corporate tax responsiveness varies across countries", url: "https://www.brookings.edu/articles/corporate-tax-responsiveness-varies-across-countries-and-that-heterogeneity-matters-for-global-coordination/"}
     topics: [tax]
 
+  - title: "Improving the Destination-Based Cash-Flow Tax: Combining a Value-Added Tax with a Worker Credit"
+    with: "William G. Gale and Adam Looney"
+    status: "Prepared for “The Forces Shaping America's Fiscal Future” conference, University of Utah, 2026"
+    date: "2026-11"
+    url: "https://www.brookings.edu/wp-content/uploads/2026/11/202611_Gale-Looney-Patel.pdf"
+    also:
+      - {label: "Brookings page", url: "https://www.brookings.edu/articles/improving-the-destination-based-cash-flow-tax/"}
+    topics: [tax]
+
   - title: "Measuring Housing Underproduction: Why Estimates Diverge and What a National Number Can Say"
     status: "Prepared for the Federal Reserve Bank of Boston conference “Residential Realities: Understanding Challenges and Considering Solutions in the U.S. Housing Market,” November 2026"
     date: "2026-11"
