@@ -169,6 +169,13 @@ working:
       - {label: "Brookings brief", title: "Corporate tax responsiveness varies across countries", url: "https://www.brookings.edu/articles/corporate-tax-responsiveness-varies-across-countries-and-that-heterogeneity-matters-for-global-coordination/"}
     topics: [tax]
 
+  - title: "Taxable Income on the Job Ladder: On-the-Job Search and the Welfare Cost of Labor Taxation"
+    with: "Brendan Epstein and Musa Orak"
+    status: "Federal Reserve Board International Finance Discussion Paper 1451"
+    date: "2026-11"
+    url: "https://www.federalreserve.gov/econres/ifdp/files/ifdp1451.pdf"
+    topics: [tax, social]
+
   - title: "Improving the Destination-Based Cash-Flow Tax: Combining a Value-Added Tax with a Worker Credit"
     with: "William G. Gale and Adam Looney"
     status: "Prepared for “The Forces Shaping America's Fiscal Future” conference, University of Utah, 2026"
